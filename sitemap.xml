@@ -177,7 +177,7 @@
   </url>
   <url>
     <loc>https://istartec.co/loule/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/loule/" />
@@ -222,7 +222,7 @@
   </url>
   <url>
     <loc>https://istartec.co/onde-trabalhamos/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/onde-trabalhamos/" />
@@ -303,12 +303,30 @@
   </url>
   <url>
     <loc>https://istartec.co/almancil/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/almancil/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/almancil/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/almancil/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/vale-do-lobo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/vale-do-lobo/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/vale-do-lobo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/vale-do-lobo/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/quinta-do-lago/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/quinta-do-lago/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/quinta-do-lago/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/quinta-do-lago/" />
   </url>
   <url>
     <loc>https://istartec.co/carvoeiro/</loc>
@@ -609,7 +627,7 @@
   </url>
   <url>
     <loc>https://istartec.co/en/loule/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/loule/" />
@@ -654,7 +672,7 @@
   </url>
   <url>
     <loc>https://istartec.co/en/areas-we-serve/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/areas-we-serve/" />
@@ -735,12 +753,30 @@
   </url>
   <url>
     <loc>https://istartec.co/en/almancil/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/almancil/" />
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/almancil/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/almancil/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/vale-do-lobo/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/vale-do-lobo/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/vale-do-lobo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/vale-do-lobo/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/quinta-do-lago/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/quinta-do-lago/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/quinta-do-lago/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/quinta-do-lago/" />
   </url>
   <url>
     <loc>https://istartec.co/en/carvoeiro/</loc>
