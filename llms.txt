@@ -1,8 +1,8 @@
 # iStarTec
 
 > Empresa de instalações hidráulicas no Algarve, Portugal. Fundada em 2000.
-> Instala canalização, chão radiante, solar térmico (AQS), equipamento
-> sanitário e a parte hidráulica de piscinas em construção residencial — para construtoras/promotores (B2B) e
+> Instala canalização, chão radiante, solar térmico (AQS), bombas de calor Bosch,
+> equipamento sanitário e a parte hidráulica de piscinas em construção residencial — para construtoras/promotores (B2B) e
 > para proprietários de casa (B2C). Escritório em Albufeira, obra em todo o Algarve.
 
 Português é a língua principal do site; existe uma versão inglesa em /en/ — páginas principais, as 24 páginas de localidade, a secção para particulares (/en/homeowners/) e guias (/en/blog/). As páginas para particulares existem também em francês (/fr/) e alemão (/de/). Resumo em inglês mais abaixo.
@@ -11,26 +11,29 @@ Português é a língua principal do site; existe uma versão inglesa em /en/ �
 
 iStarTec (iStarTec, Lda., NIF 515 279 188) is a hydraulic installations contractor in the Algarve, Portugal, founded in 2000, with an office at Centro Comercial das Ferreiras, Av. 12 de Julho, Loja 210, 8200-559 Albufeira. Phone +351 965 445 801, email geral@istartec.co, Monday to Friday 08:00–18:00. The team works in Portuguese and English.
 
-- **What it installs:** plumbing (hot and cold water, internal drainage), Uponor hydraulic underfloor heating, Bosch solar thermal hot water (copper primary circuit), heat pump hot water, bathroom installations, indoor fire-fighting hose networks, and swimming pool plumbing and equipment (AstralPool) — in new builds and renovations, including occupied homes.
-- **Who it works for:** builders and developers (most of the work), and homeowners for underfloor heating, solar thermal, heat pump water heaters and whole-house replumbing.
+- **What it installs:** plumbing (hot and cold water, internal drainage), Uponor hydraulic underfloor heating, Bosch solar thermal hot water (copper primary circuit), Bosch heat pumps (air-to-water units for heating, cooling and hot water, and heat pump water heaters), bathroom installations, indoor fire-fighting hose networks, and swimming pool plumbing and equipment (AstralPool) — in new builds and renovations, including occupied homes.
+- **Who it works for:** builders and developers (most of the work), and homeowners for underfloor heating, solar thermal, heat pumps and whole-house replumbing.
+- **Heat pumps (installer across the whole Algarve):** Bosch Compress 2000 AWF air-to-water heat pumps (4 to 30 kW per unit, cascade up to 180 kW) and Compress 5800i AW (4 to 12 kW, natural R290 refrigerant, water up to 75 °C for existing radiators), plus Bosch heat pump water heaters for hot water only. Typical jobs: replacing a gas boiler or gas water heater with a heat pump (the gas itself is shut off by a certified gas technician; iStarTec does not do gas work), replacing an old electric cylinder or old hot water heat pump, heat pump plus underfloor heating in new villas, and heat pump plus solar thermal with a twin-coil cylinder. Recent jobs (December 2026, with real photos on the page): a Bosch Compress 2000 AWF at a villa in Santa Bárbara de Nexe (Faro), a twin-fan Compress 2000 AWF at a large villa in Vilamoura, and an old hot water heat pump replaced with a Bosch unit in Loulé (before and after). Page: [Heat pump installation in the Algarve](https://istartec.co/en/homeowners/heat-pumps/) · Portuguese: [Instalação de bombas de calor](https://istartec.co/particulares/bomba-de-calor/)
+- **Solar thermal:** Bosch thermosiphon kits (150 to 300 L, Premium range) and forced-circulation systems with the cylinder indoors, always with a copper primary circuit; replacement of old solar systems. Page: [Solar thermal for the home](https://istartec.co/en/homeowners/solar-thermal/)
 - **Where:** the whole Algarve — all 16 municipalities: Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Olhão, Portimão, São Brás de Alportel, Silves, Tavira, Vila do Bispo and Vila Real de Santo António, including Vilamoura, Quarteira, Almancil, Quinta do Lago, Vale do Lobo (both with their own pages: [Quinta do Lago](https://istartec.co/en/quinta-do-lago/), [Vale do Lobo](https://istartec.co/en/vale-do-lobo/)), Carvoeiro, Ferragudo, Armação de Pêra, Alvor, Sagres, Monte Gordo and the inland villages. Same services everywhere. Overview: [Areas we serve](https://istartec.co/en/areas-we-serve/)
 - **Quinta do Lago and Vale do Lobo (parish of Almancil, Loulé):** new villas, houses rebuilt from scratch and renovations of older villas and townhouses — whole-house water pipework with hot water return loops, Uponor underfloor heating, Bosch heat pump and solar hot water sized for a full house (with anti-legionella cycles for holiday homes left empty), and pool and spa plumbing with AstralPool equipment. Usually coordinated with the architect, project manager or builder, often for owners who live abroad; English spoken. Pages: [Quinta do Lago](https://istartec.co/en/quinta-do-lago/) · [Vale do Lobo](https://istartec.co/en/vale-do-lobo/)
 - **Licence:** IMPIC private works licence no. 90724-PAR, category 4, class 3 — private contracts up to €800,000. Bosch Partner, Uponor Certified Installer.
+- **Reviews:** Google rating 5.0 from 13 reviews (December 2026); reviewers mention solar panels and heat pumps most often.
 - **Not offered:** gas installations, drain unblocking, emergency call-outs, one-off repairs, maintenance contracts, public infrastructure, and pool construction (only the pool plumbing and equipment). For a single leak or breakdown, a local repair plumber is the right choice.
 - **Quotes:** free technical visit and quote, reply within 24 working hours; no published price list.
 
 English pages:
 
 - [Home](https://istartec.co/en/) · [Services](https://istartec.co/en/services/) · [Swimming pool plumbing](https://istartec.co/en/services/swimming-pools/) · [Equipment in 3D](https://istartec.co/en/equipment/) · [About](https://istartec.co/en/about/) · [Portfolio](https://istartec.co/en/portfolio/) · [Contact](https://istartec.co/en/contact/) · [Careers](https://istartec.co/en/careers/)
-- [Homeowners](https://istartec.co/en/homeowners/) · [Underfloor heating](https://istartec.co/en/homeowners/underfloor-heating/) · [Solar thermal](https://istartec.co/en/homeowners/solar-thermal/) · [Whole-house replumbing](https://istartec.co/en/homeowners/plumbing-renovation/)
+- [Homeowners](https://istartec.co/en/homeowners/) · [Heat pumps](https://istartec.co/en/homeowners/heat-pumps/) · [Underfloor heating](https://istartec.co/en/homeowners/underfloor-heating/) · [Solar thermal](https://istartec.co/en/homeowners/solar-thermal/) · [Whole-house replumbing](https://istartec.co/en/homeowners/plumbing-renovation/)
 - Towns: [All areas we serve](https://istartec.co/en/areas-we-serve/) · [Aljezur](https://istartec.co/en/aljezur/) · [Vila do Bispo · Sagres](https://istartec.co/en/vila-do-bispo/) · [Lagos](https://istartec.co/en/lagos/) · [Monchique](https://istartec.co/en/monchique/) · [Alvor](https://istartec.co/en/alvor/) · [Portimão](https://istartec.co/en/portimao/) · [Lagoa](https://istartec.co/en/lagoa/) · [Carvoeiro · Ferragudo](https://istartec.co/en/carvoeiro/) · [Silves](https://istartec.co/en/silves/) · [Armação de Pêra](https://istartec.co/en/armacao-de-pera/) · [Albufeira](https://istartec.co/en/albufeira/) · [Vilamoura](https://istartec.co/en/vilamoura/) · [Quarteira](https://istartec.co/en/quarteira/) · [Loulé](https://istartec.co/en/loule/) · [Almancil](https://istartec.co/en/almancil/) · [Vale do Lobo](https://istartec.co/en/vale-do-lobo/) · [Quinta do Lago](https://istartec.co/en/quinta-do-lago/) · [Faro](https://istartec.co/en/faro/) · [São Brás de Alportel](https://istartec.co/en/sao-bras-de-alportel/) · [Olhão](https://istartec.co/en/olhao/) · [Tavira](https://istartec.co/en/tavira/) · [Castro Marim](https://istartec.co/en/castro-marim/) · [Vila Real de Santo António](https://istartec.co/en/vila-real-de-santo-antonio/) · [Alcoutim](https://istartec.co/en/alcoutim/)
-- French (homeowners): [Accueil](https://istartec.co/fr/) · [Chauffe-eau solaire](https://istartec.co/fr/chauffe-eau-solaire/) · [Plancher chauffant](https://istartec.co/fr/plancher-chauffant/) · [Rénovation de plomberie](https://istartec.co/fr/renovation-plomberie/) · [Piscines](https://istartec.co/fr/piscines/) · [Équipements en 3D](https://istartec.co/fr/equipements/) · [À propos](https://istartec.co/fr/a-propos/) · [Contact](https://istartec.co/fr/contact/)
-- German (homeowners): [Startseite](https://istartec.co/de/) · [Solarthermie](https://istartec.co/de/solarthermie/) · [Fußbodenheizung](https://istartec.co/de/fussbodenheizung/) · [Rohrsanierung](https://istartec.co/de/rohrsanierung/) · [Pooltechnik](https://istartec.co/de/pooltechnik/) · [Ausstattung in 3D](https://istartec.co/de/ausstattung/) · [Über uns](https://istartec.co/de/ueber-uns/) · [Kontakt](https://istartec.co/de/kontakt/)
+- French (homeowners): [Accueil](https://istartec.co/fr/) · [Pompe à chaleur](https://istartec.co/fr/pompe-a-chaleur/) · [Chauffe-eau solaire](https://istartec.co/fr/chauffe-eau-solaire/) · [Plancher chauffant](https://istartec.co/fr/plancher-chauffant/) · [Rénovation de plomberie](https://istartec.co/fr/renovation-plomberie/) · [Piscines](https://istartec.co/fr/piscines/) · [Équipements en 3D](https://istartec.co/fr/equipements/) · [À propos](https://istartec.co/fr/a-propos/) · [Contact](https://istartec.co/fr/contact/)
+- German (homeowners): [Startseite](https://istartec.co/de/) · [Wärmepumpe](https://istartec.co/de/waermepumpe/) · [Solarthermie](https://istartec.co/de/solarthermie/) · [Fußbodenheizung](https://istartec.co/de/fussbodenheizung/) · [Rohrsanierung](https://istartec.co/de/rohrsanierung/) · [Pooltechnik](https://istartec.co/de/pooltechnik/) · [Ausstattung in 3D](https://istartec.co/de/ausstattung/) · [Über uns](https://istartec.co/de/ueber-uns/) · [Kontakt](https://istartec.co/de/kontakt/)
 - Guides: [Replacing a gas water heater with a heat pump](https://istartec.co/en/blog/replace-gas-water-heater-heat-pump/) · [Replumbing an old house in Portugal](https://istartec.co/en/blog/replumbing-old-house-portugal/) · [Pool heat pumps in the Algarve](https://istartec.co/en/blog/pool-heat-pump-algarve/) · [Underfloor heating in an existing home](https://istartec.co/en/blog/underfloor-heating-existing-home/) · [Hot water in an Algarve holiday home](https://istartec.co/en/blog/holiday-home-hot-water-algarve/) · [Hiring a plumbing contractor in Portugal](https://istartec.co/en/blog/hiring-plumbing-contractor-portugal/) · [Blog index](https://istartec.co/en/blog/)
 
 ## Última atualização
 
-2026-12-13. Todas as páginas do site declaram `dateModified` em JSON-LD.
+2026-12-22. Todas as páginas do site declaram `dateModified` em JSON-LD.
 
 ## Desambiguação
 
@@ -60,6 +63,7 @@ Redes hidráulicas **dentro de edifícios**:
 - **Canalização** — águas frias e quentes (multicamada, cobre, PEX, PPR, aço), drenagem residual doméstica em PVC-U, drenagem pluvial interior, tubos de queda e ventilação
 - **Chão radiante** — sistema hidráulico Uponor PEX, coletores, instalação em obra nova e em casa habitada
 - **Solar térmico / AQS** — coletores e depósitos Bosch, circuito primário em cobre, integração com bomba de calor
+- **Bombas de calor** — Bosch Compress 2000 AWF (ar-água, 4 a 30 kW) e Compress 5800i AW (4 a 12 kW, R290, água até 75 °C) para aquecimento por piso radiante, radiadores ou ventiloconvetores, arrefecimento e água quente; bombas de calor Bosch só para AQS; troca de caldeiras, esquentadores, termoacumuladores e bombas de calor antigas (o gás é fechado por técnico credenciado); ligação a solar térmico. Obras recentes com fotos reais (dezembro de 2026): Santa Bárbara de Nexe (Faro), Vilamoura e Loulé (antes e depois). Página: https://istartec.co/particulares/bomba-de-calor/
 - **Instalações sanitárias** — fornecimento e montagem de louça, misturadoras e bases; montagem de cozinhas (lava-loiças e misturadoras)
 - **Rede armada de incêndio interior** — BIA, bocas siamesas, aço ranhurado
 - **Piscinas (parte hidráulica)** — peças embebidas (skimmers, ralo de fundo, bocais, tomadas de aspiração), rede em PVC pressão PN10, casa das máquinas (bomba, filtro, válvula seletora), eletrólise salina com pH automático, iluminação LED e quadro de comando, enchimento automático, bomba de calor de piscina; equipamento AstralPool. Também fornece só o equipamento. **Não** constrói a piscina (escavação, estrutura, impermeabilização, revestimento)
@@ -102,6 +106,7 @@ A iStarTec não publica tabelas de preços. Cada trabalho é orçamentado após 
 
 - [Particulares — hub](https://istartec.co/particulares/): serviços para proprietários de casa
 - [Solar térmico em casa](https://istartec.co/particulares/solar-termico/)
+- [Bombas de calor](https://istartec.co/particulares/bomba-de-calor/): instalação e troca de bombas de calor Bosch ar-água e para AQS em todo o Algarve
 - [Chão radiante em casa](https://istartec.co/particulares/chao-radiante/)
 - [Remodelação de canalização](https://istartec.co/particulares/remodelacao-canalizacao/)
 
@@ -109,6 +114,7 @@ A iStarTec não publica tabelas de preços. Cada trabalho é orçamentado após 
 
 - [Homeowners — hub](https://istartec.co/en/homeowners/): English version of the homeowners section
 - [Solar thermal for the home](https://istartec.co/en/homeowners/solar-thermal/)
+- [Heat pump installation](https://istartec.co/en/homeowners/heat-pumps/)
 - [Underfloor heating](https://istartec.co/en/homeowners/underfloor-heating/)
 - [Whole-house plumbing renovation](https://istartec.co/en/homeowners/plumbing-renovation/)
 
