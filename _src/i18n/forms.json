@@ -9,7 +9,7 @@
   "email": "E-mail *",
   "phone": "Téléphone",
   "location": "Où se trouve la maison ?",
-  "location_ph": "ex. Lagos, Albufeira, Tavira…",
+  "location_ph": "ex. Lagos, Albufeira, Faro…",
   "services": "Ce qui vous intéresse",
   "svc": [
    [
@@ -52,7 +52,7 @@
   "email": "E-Mail *",
   "phone": "Telefon",
   "location": "Wo steht das Haus?",
-  "location_ph": "z. B. Lagos, Albufeira, Tavira…",
+  "location_ph": "z. B. Lagos, Albufeira, Faro…",
   "services": "Was Sie interessiert",
   "svc": [
    [
