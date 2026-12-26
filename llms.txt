@@ -17,7 +17,7 @@ iStarTec (iStarTec, Lda., NIF 515 279 188) is a hydraulic installations contract
 - **Solar thermal:** Bosch thermosiphon kits (150 to 300 L, Premium range) and forced-circulation systems with the cylinder indoors, always with a copper primary circuit; replacement of old solar systems. Page: [Solar thermal for the home](https://istartec.co/en/homeowners/solar-thermal/)
 - **Where:** 13 Algarve municipalities (not Tavira, Olhão or Vila Real de Santo António): Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Portimão, São Brás de Alportel, Silves and Vila do Bispo, including Vilamoura, Quarteira, Almancil, Quinta do Lago, Vale do Lobo (both with their own pages: [Quinta do Lago](https://istartec.co/en/quinta-do-lago/), [Vale do Lobo](https://istartec.co/en/vale-do-lobo/)), Carvoeiro, Ferragudo, Armação de Pêra, Alvor, Sagres, Monte Gordo and the inland villages. Same services everywhere. Overview: [Areas we serve](https://istartec.co/en/areas-we-serve/)
 - **Quinta do Lago and Vale do Lobo (parish of Almancil, Loulé):** new villas, houses rebuilt from scratch and renovations of older villas and townhouses — whole-house water pipework with hot water return loops, Uponor underfloor heating, Bosch heat pump and solar hot water sized for a full house (with anti-legionella cycles for holiday homes left empty), and pool and spa plumbing with AstralPool equipment. Usually coordinated with the architect, project manager or builder, often for owners who live abroad; English spoken. Pages: [Quinta do Lago](https://istartec.co/en/quinta-do-lago/) · [Vale do Lobo](https://istartec.co/en/vale-do-lobo/)
-- **Licence:** IMPIC private works licence no. 90724-PAR, category 4, class 3 — private contracts up to €800,000. Bosch Partner, Uponor Certified Installer.
+- **Licence:** IMPIC private works licence no. 90724-PAR, category 4, class 3 — private contracts up to €800,000. Anyone can check it in the official construction licence search: https://www.gov.pt/servicos/pesquisar-o-alvara-de-construcao (search by NIF 515 279 188). Bosch Partner, Uponor Certified Installer.
 - **Reviews:** Google rating 5.0 from 13 reviews (December 2026); reviewers mention solar panels and heat pumps most often.
 - **Not offered:** gas installations, drain unblocking, emergency call-outs, one-off repairs, maintenance contracts, public infrastructure, and pool construction (only the pool plumbing and equipment). For a single leak or breakdown, a local repair plumber is the right choice.
 - **Quotes:** free technical visit and quote, reply within 24 working hours; no published price list.
@@ -33,7 +33,7 @@ English pages:
 
 ## Última atualização
 
-2026-12-24. Todas as páginas do site declaram `dateModified` em JSON-LD.
+2026-12-26. Todas as páginas do site declaram `dateModified` em JSON-LD.
 
 ## Desambiguação
 
@@ -52,7 +52,7 @@ hidráulicas sediada em Albufeira, no Algarve. Não têm qualquer relação.
 - **Email:** geral@istartec.co
 - **Horário:** segunda a sexta, 08:00–18:00
 - **Área servida:** 13 concelhos do distrito de Faro (Albufeira, Alcoutim, Aljezur, Castro Marim, Faro, Lagoa, Lagos, Loulé, Monchique, Portimão, São Brás de Alportel, Silves, Vila do Bispo), do litoral às aldeias do interior e da serra, com os mesmos serviços em todas as zonas. Não trabalha nos concelhos de Tavira, Olhão e Vila Real de Santo António. Lista completa: https://istartec.co/onde-trabalhamos/
-- **Alvará IMPIC:** n.º 90724-PAR, de obras particulares — categoria 4ª (instalações elétricas e mecânicas), classe 3; habilita obras particulares até 800.000 € por contrato
+- **Alvará IMPIC:** n.º 90724-PAR, de obras particulares — categoria 4ª (instalações elétricas e mecânicas), classe 3; habilita obras particulares até 800.000 € por contrato. Verificação pública: https://www.gov.pt/servicos/pesquisar-o-alvara-de-construcao (pesquisar pelo NIF 515 279 188)
 - **Certificações:** Parceiro Bosch, Instalador Certificado Uponor
 - **Entidade Google:** https://www.google.com/search?kgmid=/g/11z5pdfqmr
 
