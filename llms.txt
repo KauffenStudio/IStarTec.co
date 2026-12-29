@@ -144,7 +144,7 @@ A iStarTec não publica tabelas de preços. Cada trabalho é orçamentado após 
 - [Bomba de calor antiga: reparar ou substituir](https://istartec.co/blog/bomba-calor-antiga-reparar-ou-substituir/): reparar se a máquina é recente e a avaria é numa peça (assistência da marca); substituir com compressor numa máquina antiga, depósito a verter, fugas repetidas ou peças descontinuadas; R410A: o Regulamento (UE) 2024/573 não obriga a trocar uma máquina que funciona; a iStarTec substitui, não repara; caso real em Loulé
 - [Índice do blog](https://istartec.co/blog/)
 
-Os guias citam as fontes primárias em que assentam (EUR-Lex para as Diretivas (UE) 2024/1275 e 2020/2184, Diário da República para os Decretos-Lei 101-D/2020, 97/2017 e 555/99 e a Portaria 138-I/2021, DGEG, ADENE, Fundo Ambiental e OMS). Os intervalos de preço dos guias de junho de 2026 são dados próprios da iStarTec, com base em obra executada no Algarve; os guias de outubro a dezembro de 2026 não indicam preços, porque os orçamentos são feitos caso a caso após visita técnica.
+Os guias citam as fontes primárias em que assentam (EUR-Lex para as Diretivas (UE) 2024/1275 e 2020/2184, Diário da República para os Decretos-Lei 101-D/2020, 97/2017 e 555/99 e a Portaria 138-I/2021, DGEG, ADENE, Fundo Ambiental e OMS). Os guias não indicam preços, porque os orçamentos são feitos caso a caso após visita técnica. A única exceção é o guia de junho de 2026 sobre a EPBD, com duas ordens de grandeza próprias da iStarTec (custo de operação anual e custo de substituição de equipamento); os guias de junho sobre chão radiante e sobre bomba de calor ou solar térmico foram reescritos a 29/12/2026 e já não têm valores em euros.
 
 ## Optional
 
