@@ -118,8 +118,9 @@ def json_strings(obj, ld, key=None):
 
 
 # Links that exist only in English and are left out of the FR/DE pages
-# (the careers page is for job applicants, not for the homeowners these pages serve)
-EN_ONLY = re.compile(r'\s*<li><a href="/en/careers/"[^>]*>Careers</a></li>')
+# (the careers page is for job applicants, not for the homeowners these pages serve;
+#  <p class="en-only"> marks paragraphs that link to English-only pages, such as the EN blog)
+EN_ONLY = re.compile(r'\s*<li><a href="/en/careers/"[^>]*>Careers</a></li>|\s*<p class="en-only">.*?</p>', re.S)
 
 
 def collect(src_html):

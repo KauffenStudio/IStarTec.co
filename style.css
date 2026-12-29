@@ -1422,6 +1422,10 @@ input, select, textarea { font: inherit; }
   gap: 3rem;
   padding-block: 4rem;
 }
+/* footers with an extra links column (Serviços / Particulares): 5 columns on desktop */
+@media (min-width: 1025px) {
+  .footer__inner:has(> :nth-child(5)) { grid-template-columns: 1.4fr 1fr 1fr 1fr 1.4fr; gap: 2.5rem; }
+}
 .footer__logo { margin-bottom: 1rem; }
 .footer__logo .nav__logo-text { color: var(--white); }
 .footer__brand p {
@@ -2652,6 +2656,10 @@ body .article-hero {
   text-decoration: none;
 }
 .service-card__more:hover { text-decoration: underline; }
+
+/* service links under the service blocks of the town pages */
+.svc-more a { color: var(--blue); font-weight: 600; text-decoration: none; }
+.svc-more a:hover { text-decoration: underline; }
 
 @media (max-width: 768px) {
   .service-card--wide { grid-template-columns: 1fr; }
