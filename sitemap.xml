@@ -408,6 +408,51 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/substituir-solar-termico-antigo/" />
   </url>
   <url>
+    <loc>https://istartec.co/blog/trocar-caldeira-bomba-calor-radiadores/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/trocar-caldeira-bomba-calor-radiadores/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/replace-boiler-heat-pump-radiators/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/trocar-caldeira-bomba-calor-radiadores/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/blog/potencia-bomba-calor-casa/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/potencia-bomba-calor-casa/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/heat-pump-size-algarve-home/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/potencia-bomba-calor-casa/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/blog/onde-instalar-unidade-exterior-bomba-calor/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/onde-instalar-unidade-exterior-bomba-calor/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/heat-pump-outdoor-unit-placement/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/onde-instalar-unidade-exterior-bomba-calor/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/blog/bomba-calor-casa-nova-projeto/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/bomba-calor-casa-nova-projeto/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/heat-pump-new-build-portugal/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/bomba-calor-casa-nova-projeto/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/blog/bomba-calor-antiga-reparar-ou-substituir/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/bomba-calor-antiga-reparar-ou-substituir/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/old-heat-pump-repair-or-replace/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/bomba-calor-antiga-reparar-ou-substituir/" />
+  </url>
+  <url>
     <loc>https://istartec.co/blog/casa-ferias-agua-quente-bomba-calor/</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -821,6 +866,51 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/underfloor-heating-existing-home/" />
     <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/chao-radiante-casa-habitada/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/chao-radiante-casa-habitada/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/blog/replace-boiler-heat-pump-radiators/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/replace-boiler-heat-pump-radiators/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/trocar-caldeira-bomba-calor-radiadores/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/trocar-caldeira-bomba-calor-radiadores/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/blog/heat-pump-size-algarve-home/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/heat-pump-size-algarve-home/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/potencia-bomba-calor-casa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/potencia-bomba-calor-casa/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/blog/heat-pump-outdoor-unit-placement/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/heat-pump-outdoor-unit-placement/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/onde-instalar-unidade-exterior-bomba-calor/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/onde-instalar-unidade-exterior-bomba-calor/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/blog/heat-pump-new-build-portugal/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/heat-pump-new-build-portugal/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/bomba-calor-casa-nova-projeto/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/bomba-calor-casa-nova-projeto/" />
+  </url>
+  <url>
+    <loc>https://istartec.co/en/blog/old-heat-pump-repair-or-replace/</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://istartec.co/en/blog/old-heat-pump-repair-or-replace/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://istartec.co/blog/bomba-calor-antiga-reparar-ou-substituir/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://istartec.co/blog/bomba-calor-antiga-reparar-ou-substituir/" />
   </url>
   <url>
     <loc>https://istartec.co/en/blog/holiday-home-hot-water-algarve/</loc>
