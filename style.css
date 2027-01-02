@@ -3033,3 +3033,8 @@ body .article-hero {
 }
 /* Russian pages: Space Grotesk has no Cyrillic letters, so headings use Inter like the body text */
 html[lang="ru"] body, html[lang="ru"] body * { font-family: 'Inter', system-ui, sans-serif; }
+/* long single words ("водонагреватели", "Fußbodenheizung") overflow the hero title on phones */
+html[lang="ru"] .hero__title, html[lang="de"] .hero__title { overflow-wrap: break-word; }
+@media (max-width: 480px) {
+  html[lang="ru"] .hero__title, html[lang="de"] .hero__title { font-size: 8.6vw; }
+}
