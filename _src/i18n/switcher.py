@@ -1,4 +1,4 @@
-"""Put the PT · EN · FR · DE language switcher in the header of every page.
+"""Put the PT · EN · FR · DE · RU language switcher in the header of every page.
 
 Each code links to the same page in that language when it exists (hreflang tags or
 groups.json), otherwise to that language's home. Run after adding pages:
@@ -8,9 +8,9 @@ import glob, json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
 GROUPS = json.load(open(os.path.join(HERE, 'groups.json')))
-NAMES = {'pt': 'Português', 'en': 'English', 'fr': 'Français', 'de': 'Deutsch'}
-HOME = {'pt': '/', 'en': '/en/', 'fr': '/fr/', 'de': '/de/'}
-LABEL = {'pt': 'Idioma', 'en': 'Language', 'fr': 'Langue', 'de': 'Sprache'}
+NAMES = {'pt': 'Português', 'en': 'English', 'fr': 'Français', 'de': 'Deutsch', 'ru': 'Русский'}
+HOME = {'pt': '/', 'en': '/en/', 'fr': '/fr/', 'de': '/de/', 'ru': '/ru/'}
+LABEL = {'pt': 'Idioma', 'en': 'Language', 'fr': 'Langue', 'de': 'Sprache', 'ru': 'Язык'}
 
 
 def page_path(f):
@@ -19,7 +19,7 @@ def page_path(f):
 
 
 def lang_of(path):
-    for l in ('en', 'fr', 'de'):
+    for l in ('en', 'fr', 'de', 'ru'):
         if path.startswith('/' + l + '/'):
             return l
     return 'pt'
@@ -32,7 +32,7 @@ def alternates(path, html):
         if code in NAMES:
             alt[code] = href
     for g in GROUPS:
-        if path in (g['pt'], g['en'], g.get('fr'), g.get('de')):
+        if path in (g['pt'], g['en'], g.get('fr'), g.get('de'), g.get('ru')):
             for l in NAMES:
                 if g.get(l):
                     alt[l] = g[l]
@@ -48,7 +48,7 @@ CHECK = '<svg class="lang-dd__check" viewBox="0 0 16 16" fill="none" stroke="cur
 
 def markup(alt, cur):
     items = []
-    for l in ('pt', 'en', 'fr', 'de'):
+    for l in ('pt', 'en', 'fr', 'de', 'ru'):
         on = l == cur
         a = f'<a class="lang-dd__item{" is-current" if on else ""}" href="{alt[l]}" hreflang="{l}" lang="{l}"' + (' aria-current="true"' if on else '') + '>'
         items.append(f'<li>{a}<span class="lang-dd__name">{NAMES[l]}</span><span class="lang-dd__code">{l.upper()}</span>{CHECK}</a></li>')

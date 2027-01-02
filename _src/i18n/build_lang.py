@@ -1,11 +1,11 @@
-"""Build the French and German pages from their English sources.
+"""Build the French, German and Russian pages from their English sources.
 
     python3 _src/i18n/build_lang.py todo  fr   # list English strings still missing in fr.json -> todo_fr.json
     python3 _src/i18n/build_lang.py merge fr   # zip todo_fr.json with add_fr.json (same order) into fr.json
     python3 _src/i18n/build_lang.py build fr   # write /fr/... pages (refuses while strings are missing)
 
 Needs beautifulsoup4. Pages and URLs come from groups.json; translations are a shared
-dictionary per language (fr.json / de.json) keyed by the English text, so menus,
+dictionary per language (fr.json / de.json / ru.json) keyed by the English text, so menus,
 footers and repeated catalogue strings are translated once, and a rebuild after the
 English page changes only asks for the new strings.
 
@@ -19,7 +19,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
 GROUPS = json.load(open(os.path.join(HERE, 'groups.json')))
 SITE = 'https://istartec.co'
-LOCALE = {'fr': ('fr', 'fr_FR', 'fr-FR'), 'de': ('de', 'de_DE', 'de-DE')}
+LOCALE = {'fr': ('fr', 'fr_FR', 'fr-FR'), 'de': ('de', 'de_DE', 'de-DE'), 'ru': ('ru', 'ru_RU', 'ru-RU')}
 INLINE = {'a', 'strong', 'em', 'b', 'i', 'span', 'br', 'sup', 'sub', 'small', 'abbr', 'code', 'mark', 'time', 'u', 's'}
 SKIP = {'script', 'style', 'svg', 'noscript', 'template', 'math'}
 ATTRS = ('alt', 'title', 'aria-label', 'placeholder', 'data-title', 'data-count', 'data-count1')
@@ -117,7 +117,7 @@ def json_strings(obj, ld, key=None):
                 yield from json_strings(v, ld, key)
 
 
-# Links that exist only in English and are left out of the FR/DE pages
+# Links that exist only in English and are left out of the FR/DE/RU pages
 # (the careers page is for job applicants, not for the homeowners these pages serve;
 #  <p class="en-only"> marks paragraphs that link to English-only pages, such as the EN blog)
 EN_ONLY = re.compile(r'\s*<li><a href="/en/careers/"[^>]*>Careers</a></li>|\s*<p class="en-only">.*?</p>', re.S)
@@ -171,7 +171,7 @@ def build_page(g, lang, tr):
     soup = BeautifulSoup(src, 'html.parser')
     T = lambda s: tr.get(norm(s), None)
     missing = []
-    # every FR/DE page is for homeowners: the top bar highlights that pill
+    # every FR/DE/RU page is for homeowners: the top bar highlights that pill
     for a in soup.select('a.audience-pill'):
         biz = a.get('href') == '/en/'
         cls = [c for c in a.get('class', []) if c != 'audience-pill--active'] + ([] if biz else ['audience-pill--active'])
@@ -243,6 +243,11 @@ def build_page(g, lang, tr):
                 data['lang'] = lang
                 txt = json.dumps(data, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
             sc.string = '\n' + txt + '\n  ' if typ == 'application/ld+json' else txt
+    # plural forms beyond "one" and "other" for the catalogue count (catalogo.js picks them with Intl.PluralRules)
+    for k in ('one', 'few'):
+        if FORMS[lang].get('count_' + k):
+            for el in soup.find_all(attrs={'data-count': True}):
+                el['data-count-' + k] = FORMS[lang]['count_' + k]
     html = str(soup)
     # internal links and JSON-LD URLs to the translated pages (longest paths first)
     for en_path, l_path in sorted(url_map(lang).items(), key=lambda kv: -len(kv[0])):
@@ -260,8 +265,9 @@ def build_page(g, lang, tr):
     # page language, canonical, hreflang, Open Graph
     code, og, inlang = LOCALE[lang]
     html = re.sub(r'<html lang="[^"]*"', f'<html lang="{code}"', html, count=1)
-    html = re.sub(r'<link rel="alternate" hreflang="[^"]+" href="[^"]+"\s*/?>\s*', '', html)
-    alts = ''.join(f'<link rel="alternate" hreflang="{h}" href="{SITE}{g[k]}"/>\n  ' for h, k in (('pt-PT', 'pt'), ('en', 'en'), ('fr', 'fr'), ('de', 'de'), ('x-default', 'pt')))
+    # the English page's own hreflang links go (BeautifulSoup writes attributes in alphabetical order)
+    html = re.sub(r'<link\b(?=[^>]*\brel="alternate")(?=[^>]*\bhreflang=")[^>]*>\s*', '', html)
+    alts = ''.join(f'<link rel="alternate" hreflang="{h}" href="{SITE}{g[k]}"/>\n  ' for h, k in (('pt-PT', 'pt'), ('en', 'en'), ('fr', 'fr'), ('de', 'de'), ('ru', 'ru'), ('x-default', 'pt')) if g.get(k))
     html = re.sub(r'(<link href="[^"]*" rel="canonical"\s*/?>|<link rel="canonical" href="[^"]*"\s*/?>)', f'<link rel="canonical" href="{SITE}{g[lang]}"/>\n  ' + alts.rstrip(), html, count=1)
     html = re.sub(r'(<meta content=")en_GB(" property="og:locale")', rf'\g<1>{og}\g<2>', html)
     html = re.sub(r'(<meta property="og:locale" content=")en_GB(")', rf'\g<1>{og}\g<2>', html)
@@ -286,7 +292,7 @@ def contact_form(lang):
           <div class="form__group"><label for="email">{F['email']}</label><input type="email" id="email" name="email" autocomplete="email" required/></div>
         </div>
         <div class="form__row">
-          <div class="form__group"><label for="phone">{F['phone']}</label><input type="tel" id="phone" name="phone" placeholder="+351 / +33 / +49 …" autocomplete="tel"/></div>
+          <div class="form__group"><label for="phone">{F['phone']}</label><input type="tel" id="phone" name="phone" placeholder="{F.get('phone_ph', '+351 / +33 / +49 …')}" autocomplete="tel"/></div>
           <div class="form__group"><label for="location">{F['location']}</label><input type="text" id="location" name="location" placeholder="{F['location_ph']}"/></div>
         </div>
         <fieldset class="form__group" style="border:0;padding:0;margin-inline:0"><legend class="form__legend">{F['services']}</legend><div class="form__checkboxes">{svc}</div></fieldset>
@@ -334,7 +340,7 @@ def cmd_build(lang):
         os.makedirs(os.path.dirname(out), exist_ok=True)
         open(out, 'w', encoding='utf-8').write(html)
         print('wrote', g[lang])
-    import switcher  # the copied English switcher is replaced by the PT · EN · FR · DE one
+    import switcher  # the copied English switcher is replaced by the PT · EN · FR · DE · RU one
     switcher.run()
 
 

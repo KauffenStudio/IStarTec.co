@@ -3031,3 +3031,5 @@ body .article-hero {
 @media (min-width: 1200px) {
   html[lang="de"] .nav__link { padding-left: .6rem; padding-right: .6rem; } /* longer German labels + audience toggle */
 }
+/* Russian pages: Space Grotesk has no Cyrillic letters, so headings use Inter like the body text */
+html[lang="ru"] body, html[lang="ru"] body * { font-family: 'Inter', system-ui, sans-serif; }

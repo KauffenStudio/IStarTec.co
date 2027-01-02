@@ -10,6 +10,13 @@
   var emptyEl = document.getElementById('eqEmpty');
   var resetEl = document.getElementById('eqReset');
   var dialog = document.getElementById('eqFicha');
+  // "{n} products" / "1 product"; languages with more plural forms (Russian) add data-count-one/-few
+  var D = root.dataset, plural = window.Intl && Intl.PluralRules && new Intl.PluralRules(document.documentElement.lang || 'en');
+  function countLabel(n) {
+    if (n === 1) return D.count1;
+    var form = plural ? plural.select(n) : 'other';
+    return (form === 'one' && D.countOne) || (form === 'few' && D.countFew) || D.count;
+  }
   var state = { cat: 'all', brand: 'all', obra: 'all', q: '' };
 
   function fold(s) {
@@ -28,7 +35,7 @@
       if (ok) shown++;
     });
     lines.forEach(function (l) { l.hidden = !l.querySelector('.eq-card:not([hidden])'); });
-    countEl.textContent = (shown === 1 ? root.dataset.count1 : root.dataset.count).replace('{n}', shown);
+    countEl.textContent = countLabel(shown).replace('{n}', shown);
     emptyEl.hidden = shown > 0;
     resetEl.hidden = state.cat === 'all' && state.brand === 'all' && state.obra === 'all' && !state.q;
   }

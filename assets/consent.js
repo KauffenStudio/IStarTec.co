@@ -22,6 +22,11 @@
       more: 'Datenschutzerklärung (EN)', href: '/en/privacy/',
       accept: 'Annehmen', reject: 'Ablehnen', label: 'Cookie-Einwilligung'
     },
+    ru: {
+      text: 'Мы используем файлы cookie, чтобы понимать, какие объявления Google приводят к нам заявки. Вы можете принять или отклонить их — сайт работает в обоих случаях.',
+      more: 'Политика конфиденциальности (EN)', href: '/en/privacy/',
+      accept: 'Принять', reject: 'Отклонить', label: 'Согласие на файлы cookie'
+    },
     pt: {
       text: 'Usamos cookies para medir que anúncios Google nos trazem contactos. Pode aceitar ou recusar; o site funciona da mesma forma.',
       more: 'Política de Privacidade', href: '/privacidade/',

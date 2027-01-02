@@ -4,9 +4,10 @@
   var videos = document.querySelectorAll('video[data-obra-video]');
   if (!videos.length) return;
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Button labels follow the page language (FR/DE pages are generated and keep no data-* text)
+  // Button labels follow the page language (FR/DE/RU pages are generated and keep no data-* text)
   var LABELS = { pt: ['Pausar vídeo', 'Reproduzir vídeo'], en: ['Pause video', 'Play video'],
-                 fr: ['Mettre la vidéo en pause', 'Lire la vidéo'], de: ['Video pausieren', 'Video abspielen'] };
+                 fr: ['Mettre la vidéo en pause', 'Lire la vidéo'], de: ['Video pausieren', 'Video abspielen'],
+                 ru: ['Поставить видео на паузу', 'Воспроизвести видео'] };
   var lab = LABELS[(document.documentElement.lang || 'pt').slice(0, 2).toLowerCase()] || LABELS.pt;
 
   videos.forEach(function (video) {

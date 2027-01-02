@@ -415,10 +415,10 @@ const translations = {
 };
 
 /* ── Language engine ─────────────────────────────────────── */
-let currentLang = (window.location.pathname.match(/^\/(en|fr|de)\//) || [null, 'pt'])[1];
+let currentLang = (window.location.pathname.match(/^\/(en|fr|de|ru)\//) || [null, 'pt'])[1];
 
 function setLanguage(lang) {
-  if (!translations[lang]) { renderUnitsBadges(); return; } // FR/DE pages ship already translated
+  if (!translations[lang]) { renderUnitsBadges(); return; } // FR/DE/RU pages ship already translated
   currentLang = lang;
   document.documentElement.lang = lang;
 
@@ -1063,7 +1063,7 @@ const projectData = {
 
 /* ── Units badges ─────────────────────────────────────────── */
 function renderUnitsBadges() {
-  const label = (translations[currentLang] || {})['units.label'] || ({ fr: 'logements', de: 'Wohnungen' })[currentLang] || 'units';
+  const label = (translations[currentLang] || {})['units.label'] || ({ fr: 'logements', de: 'Wohnungen', ru: 'кв.' })[currentLang] || 'units';
   document.querySelectorAll('.portfolio-card[data-project]').forEach(card => {
     const proj = projectData[card.dataset.project];
     if (!proj || !proj.units) return;
@@ -1117,7 +1117,8 @@ function lbOpen(projectKey, startIndex = 0) {
   lbPhotos  = proj.photos;
   lbIndex   = startIndex;
 
-  const lang = currentLang;
+  // project texts exist in PT and EN; FR/DE/RU pages show the English ones
+  const lang = proj.title[currentLang] ? currentLang : 'en';
   lightboxTitle.textContent = proj.title[lang];
   lightboxType.textContent  = proj.type[lang];
   lightboxDesc.textContent  = proj.desc[lang];
@@ -1126,7 +1127,7 @@ function lbOpen(projectKey, startIndex = 0) {
   const unitsEl = document.getElementById('lightboxUnits');
   if (unitsEl) {
     if (proj.units) {
-      const unitsLabel = lang === 'pt' ? 'habitações' : 'units';
+      const unitsLabel = ({ pt: 'habitações', fr: 'logements', de: 'Wohnungen', ru: 'кв.' })[currentLang] || 'units';
       unitsEl.innerHTML = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M9 8h1M9 12h1M9 16h1M15 8h1M15 12h1M15 16h1M4 21V7l8-4 8 4v14"/></svg><strong>${proj.units}</strong> ${unitsLabel}`;
       unitsEl.style.display = '';
     } else {
@@ -1252,7 +1253,9 @@ const FORM_T = {
   fr: { 'form.sending': 'Envoi…', 'form.submit': 'Envoyer la demande', 'success.title': 'Demande envoyée',
         'success.desc': 'Merci. Nous vous répondons sous 24 heures ouvrées.', 'form.error': "Erreur d'envoi. Réessayez ou écrivez à geral@istartec.co." },
   de: { 'form.sending': 'Wird gesendet…', 'form.submit': 'Anfrage senden', 'success.title': 'Anfrage gesendet',
-        'success.desc': 'Vielen Dank. Wir antworten innerhalb von 24 Stunden an Werktagen.', 'form.error': 'Senden fehlgeschlagen. Bitte erneut versuchen oder an geral@istartec.co schreiben.' }
+        'success.desc': 'Vielen Dank. Wir antworten innerhalb von 24 Stunden an Werktagen.', 'form.error': 'Senden fehlgeschlagen. Bitte erneut versuchen oder an geral@istartec.co schreiben.' },
+  ru: { 'form.sending': 'Отправка…', 'form.submit': 'Отправить запрос', 'success.title': 'Запрос отправлен',
+        'success.desc': 'Спасибо. Мы ответим в течение 24 рабочих часов.', 'form.error': 'Ошибка отправки. Попробуйте ещё раз или напишите на geral@istartec.co.' }
 };
 const formT = (k) => ((translations[currentLang] || FORM_T[currentLang] || translations.en)[k]);
 
